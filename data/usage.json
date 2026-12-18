@@ -1,0 +1,325 @@
+{
+  "generatedAt": "2026-12-18T20:49:15.097914+00:00",
+  "totals": {
+    "requests": 628,
+    "promptTokens": 23463128,
+    "completionTokens": 118311,
+    "totalTokens": 23581439,
+    "cost": 1.407321
+  },
+  "accounts": [
+    {
+      "id": "60b5bcfa",
+      "client": "Antigravity",
+      "provider": "antigravity",
+      "account": "muhamad.hanif.tech@gmail.com",
+      "authType": "oauth",
+      "active": true,
+      "status": "active",
+      "requests": 6,
+      "promptTokens": 25118,
+      "completionTokens": 1849,
+      "totalTokens": 26967,
+      "cost": 0.072006,
+      "lastUsed": "2026-12-01T10:46:22.241Z"
+    },
+    {
+      "id": "332636f3",
+      "client": "Antigravity",
+      "provider": "antigravity",
+      "account": "mhmdhanif784@gmail.com",
+      "authType": "oauth",
+      "active": true,
+      "status": "active",
+      "requests": 15,
+      "promptTokens": 43014,
+      "completionTokens": 2167,
+      "totalTokens": 45181,
+      "cost": 0.107334,
+      "lastUsed": "2026-12-01T02:46:36.323Z"
+    },
+    {
+      "id": "837895e7",
+      "client": "Antigravity",
+      "provider": "antigravity",
+      "account": "ojanbebek1@gmail.com",
+      "authType": "oauth",
+      "active": true,
+      "status": "active",
+      "requests": 0,
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "cost": 0.0,
+      "lastUsed": "2026-12-01T02:35:25.815Z"
+    },
+    {
+      "id": "fe2b9f64",
+      "client": "Antigravity",
+      "provider": "antigravity",
+      "account": "yulipura7@gmail.com",
+      "authType": "oauth",
+      "active": true,
+      "status": "active",
+      "requests": 0,
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "cost": 0.0,
+      "lastUsed": "2026-12-01T02:35:39.919Z"
+    },
+    {
+      "id": "7207748d",
+      "client": "Antigravity",
+      "provider": "antigravity",
+      "account": "hanifaja036@gmail.com",
+      "authType": "oauth",
+      "active": true,
+      "status": "active",
+      "requests": 0,
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "cost": 0.0,
+      "lastUsed": "2026-12-01T02:35:54.062Z"
+    },
+    {
+      "id": "prov-mmf",
+      "client": "9Router",
+      "provider": "mmf",
+      "account": "mmf (shared/free)",
+      "authType": "provider",
+      "active": true,
+      "status": "active",
+      "requests": 4,
+      "promptTokens": 184,
+      "completionTokens": 364,
+      "totalTokens": 548,
+      "cost": 0.0,
+      "lastUsed": "2026-06-16T20:16:36.251Z"
+    },
+    {
+      "id": "prov-opencode",
+      "client": "9Router",
+      "provider": "opencode",
+      "account": "opencode (shared/free)",
+      "authType": "provider",
+      "active": true,
+      "status": "active",
+      "requests": 603,
+      "promptTokens": 23394812,
+      "completionTokens": 113931,
+      "totalTokens": 23508743,
+      "cost": 1.22798,
+      "lastUsed": "2026-12-01T10:46:16.118Z"
+    },
+    {
+      "id": "trae-local",
+      "client": "Trae AI",
+      "provider": "trae",
+      "account": "Trae (Free)",
+      "authType": "ide",
+      "active": true,
+      "status": "active",
+      "requests": 0,
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "cost": 0.0,
+      "lastUsed": "2026-12-18T20:49:15.097891+00:00"
+    }
+  ],
+  "models": [
+    {
+      "provider": "opencode",
+      "model": "deepseek-v4-flash-free",
+      "requests": 300,
+      "promptTokens": 16271531,
+      "completionTokens": 88248,
+      "totalTokens": 16359779,
+      "cost": 1.227728,
+      "lastUsed": "2026-06-18T10:23:09.948Z"
+    },
+    {
+      "provider": "opencode",
+      "model": "north-mini-code-free",
+      "requests": 300,
+      "promptTokens": 7118229,
+      "completionTokens": 25668,
+      "totalTokens": 7143897,
+      "cost": 0.0,
+      "lastUsed": "2026-06-18T06:37:10.881Z"
+    },
+    {
+      "provider": "antigravity",
+      "model": "gemini-4-neon-low",
+      "requests": 20,
+      "promptTokens": 67182,
+      "completionTokens": 4008,
+      "totalTokens": 71190,
+      "cost": 0.1771,
+      "lastUsed": "2026-12-01T10:37:19.191Z"
+    },
+    {
+      "provider": "opencode",
+      "model": "deepseek-v4.1-flash-free",
+      "requests": 1,
+      "promptTokens": 1794,
+      "completionTokens": 5,
+      "totalTokens": 1799,
+      "cost": 0.000253,
+      "lastUsed": "2026-12-01T10:46:16.118Z"
+    },
+    {
+      "provider": "opencode",
+      "model": "big-pickle",
+      "requests": 1,
+      "promptTokens": 1670,
+      "completionTokens": 5,
+      "totalTokens": 1675,
+      "cost": 0.0,
+      "lastUsed": "2026-12-01T10:46:07.809Z"
+    },
+    {
+      "provider": "opencode",
+      "model": "mimo-v2.6-flash-free",
+      "requests": 1,
+      "promptTokens": 1588,
+      "completionTokens": 5,
+      "totalTokens": 1593,
+      "cost": 0.0,
+      "lastUsed": "2026-12-01T10:46:10.461Z"
+    },
+    {
+      "provider": "antigravity",
+      "model": "gemini-4-neon-medium",
+      "requests": 1,
+      "promptTokens": 950,
+      "completionTokens": 8,
+      "totalTokens": 958,
+      "cost": 0.00224,
+      "lastUsed": "2026-12-01T10:46:22.241Z"
+    },
+    {
+      "provider": "mmf",
+      "model": "mimo-auto",
+      "requests": 4,
+      "promptTokens": 184,
+      "completionTokens": 364,
+      "totalTokens": 548,
+      "cost": 0.0,
+      "lastUsed": "2026-06-16T20:16:36.251Z"
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-06-16",
+      "requests": 4,
+      "promptTokens": 184,
+      "completionTokens": 364,
+      "totalTokens": 548,
+      "cost": 0.0
+    },
+    {
+      "date": "2026-06-17",
+      "requests": 7,
+      "promptTokens": 77009,
+      "completionTokens": 3048,
+      "totalTokens": 80057,
+      "cost": 0.0
+    },
+    {
+      "date": "2026-06-18",
+      "requests": 593,
+      "promptTokens": 23312751,
+      "completionTokens": 110868,
+      "totalTokens": 23423619,
+      "cost": 1.227728
+    },
+    {
+      "date": "2026-11-30",
+      "requests": 4,
+      "promptTokens": 13735,
+      "completionTokens": 451,
+      "totalTokens": 14186,
+      "cost": 0.027715
+    },
+    {
+      "date": "2026-12-01",
+      "requests": 20,
+      "promptTokens": 59449,
+      "completionTokens": 3580,
+      "totalTokens": 63029,
+      "cost": 0.151877
+    }
+  ],
+  "antigravity": {
+    "available": true,
+    "conversations": 466,
+    "steps": 119733,
+    "lastActivity": "2026-12-18 20:49:12.3443726+00:00",
+    "recentConversations": [
+      {
+        "id": "db355a8d",
+        "title": "ePlus AI Toolkit Update for Mumu Player",
+        "steps": 613,
+        "lastModified": "2026-12-18 20:49:12.3443726+00:00"
+      },
+      {
+        "id": "5ec6259f",
+        "title": "Google One ADB Automation Script",
+        "steps": 565,
+        "lastModified": "2026-12-18 19:26:25.5251557+00:00"
+      },
+      {
+        "id": "de13b913",
+        "title": "GitLab CRMBE Service CI/CD Migration",
+        "steps": 50,
+        "lastModified": "2026-12-18 10:49:58.5548983+00:00"
+      },
+      {
+        "id": "818f9fc3",
+        "title": "Checking Pending CRQ Status",
+        "steps": 340,
+        "lastModified": "2026-12-18 05:59:53.9383823+00:00"
+      },
+      {
+        "id": "f097b30e",
+        "title": "Create RMS Automation Gitlab Repo",
+        "steps": 2992,
+        "lastModified": "2026-12-18 05:33:37.5516951+00:00"
+      },
+      {
+        "id": "03f2cec9",
+        "title": "(untitled)",
+        "steps": 8,
+        "lastModified": "2026-12-17 19:00:06.7234008+00:00"
+      },
+      {
+        "id": "6c64249b",
+        "title": "Troubleshooting Api 401 Error",
+        "steps": 3086,
+        "lastModified": "2026-12-17 16:49:10.5511634+00:00"
+      },
+      {
+        "id": "8e01ab5b",
+        "title": "(untitled)",
+        "steps": 46,
+        "lastModified": "2026-12-17 16:13:33.2765469+00:00"
+      }
+    ]
+  },
+  "trae": {
+    "available": true,
+    "version": "2.3.68993",
+    "region": "cn",
+    "plan": "Free",
+    "dollarUsageBilling": true,
+    "skillsCount": 13,
+    "mcpConfigured": true
+  },
+  "mcpGate": {
+    "available": false,
+    "clients": []
+  }
+}

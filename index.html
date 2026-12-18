@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>token-view · Antigravity &amp; Trae AI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div>
+        <h1>token-view</h1>
+        <p class="subtitle">Unified token &amp; account monitor · Antigravity · Trae AI · 9Router</p>
+      </div>
+      <div class="actions">
+        <span id="updatedAt" class="badge">Syncing…</span>
+        <button id="refreshBtn" class="btn" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <section class="kpis" id="kpis">
+      <div class="card"><span class="label">Total Tokens</span><strong class="value" id="kpiTotal">—</strong></div>
+      <div class="card"><span class="label">Prompt / Completion</span><strong class="value" id="kpiSplit">—</strong></div>
+      <div class="card"><span class="label">Total Requests</span><strong class="value" id="kpiReqs">—</strong></div>
+      <div class="card"><span class="label">Est. Cost (USD)</span><strong class="value" id="kpiCost">—</strong></div>
+      <div class="card"><span class="label">Active Accounts</span><strong class="value" id="kpiAccts">—</strong></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Accounts</h2>
+        <div class="filters" id="clientFilters">
+          <button class="chip active" data-filter="all" type="button">All</button>
+          <button class="chip" data-filter="Antigravity" type="button">Antigravity</button>
+          <button class="chip" data-filter="Trae AI" type="button">Trae AI</button>
+          <button class="chip" data-filter="9Router" type="button">9Router</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Client</th>
+              <th>Account</th>
+              <th>Status</th>
+              <th class="num">Requests</th>
+              <th class="num">Prompt</th>
+              <th class="num">Completion</th>
+              <th class="num">Total Tokens</th>
+              <th class="num">Cost</th>
+              <th>Last Used</th>
+            </tr>
+          </thead>
+          <tbody id="accountsBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="panel">
+        <div class="panel-head"><h2>Models</h2></div>
+        <div id="modelsList" class="bars"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>IDE &amp; Proxy Status</h2></div>
+        <div id="ideStatus" class="status-grid"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head"><h2>Daily Usage</h2></div>
+      <div id="dailyList" class="bars"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
