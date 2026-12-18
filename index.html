@@ -11,7 +11,7 @@
     <header class="topbar">
       <div>
         <h1>token-view</h1>
-        <p class="subtitle">Unified token &amp; account monitor · Antigravity · Trae AI · 9Router</p>
+        <p class="subtitle">Token Intelligence · Antigravity · Trae AI · 9Router · mcp-gate</p>
       </div>
       <div class="actions">
         <span id="updatedAt" class="badge">Syncing…</span>
@@ -19,12 +19,28 @@
       </div>
     </header>
 
-    <section class="kpis" id="kpis">
-      <div class="card"><span class="label">Total Tokens</span><strong class="value" id="kpiTotal">—</strong></div>
-      <div class="card"><span class="label">Prompt / Completion</span><strong class="value" id="kpiSplit">—</strong></div>
-      <div class="card"><span class="label">Total Requests</span><strong class="value" id="kpiReqs">—</strong></div>
+    <section class="verdict-banner" id="verdictBanner">
+      <div class="grade-box" id="gradeBox">—</div>
+      <div class="verdict-copy">
+        <div class="verdict-title" id="verdictTitle">Analyzing token efficiency…</div>
+        <div class="verdict-detail" id="verdictDetail"></div>
+      </div>
+    </section>
+
+    <section class="kpis">
+      <div class="card"><span class="label">Exact API Tokens (9Router)</span><strong class="value" id="kpiTotal">—</strong></div>
+      <div class="card"><span class="label">Prompt : Output Ratio</span><strong class="value" id="kpiRatio">—</strong></div>
+      <div class="card"><span class="label">Avg Tokens / Req</span><strong class="value" id="kpiAvg">—</strong></div>
+      <div class="card"><span class="label">AGY Local Est. (138 logs)</span><strong class="value" id="kpiAgyEst">—</strong></div>
       <div class="card"><span class="label">Est. Cost (USD)</span><strong class="value" id="kpiCost">—</strong></div>
-      <div class="card"><span class="label">Active Accounts</span><strong class="value" id="kpiAccts">—</strong></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Before vs After Token Optimizer</h2>
+        <span class="badge" id="optStackBadge">Caveman · RTK · jcodemunch · agy-fast · mcp-gate</span>
+      </div>
+      <div class="compare-grid" id="compareGrid"></div>
     </section>
 
     <section class="panel">
@@ -43,6 +59,7 @@
             <tr>
               <th>Client</th>
               <th>Account</th>
+              <th>Source</th>
               <th>Status</th>
               <th class="num">Requests</th>
               <th class="num">Prompt</th>
@@ -63,8 +80,8 @@
         <div id="modelsList" class="bars"></div>
       </div>
       <div class="panel">
-        <div class="panel-head"><h2>IDE &amp; Proxy Status</h2></div>
-        <div id="ideStatus" class="status-grid"></div>
+        <div class="panel-head"><h2>Data Sources &amp; Provenance</h2></div>
+        <div id="sourcesList" class="sources-list"></div>
       </div>
     </section>
 

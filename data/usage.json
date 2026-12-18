@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:49:15.097914+00:00",
+  "generatedAt": "2026-12-18T20:56:48.454734+00:00",
   "totals": {
     "requests": 628,
     "promptTokens": 23463128,
@@ -14,6 +14,7 @@
       "provider": "antigravity",
       "account": "muhamad.hanif.tech@gmail.com",
       "authType": "oauth",
+      "sourceType": "Exact (9Router)",
       "active": true,
       "status": "active",
       "requests": 6,
@@ -29,6 +30,7 @@
       "provider": "antigravity",
       "account": "mhmdhanif784@gmail.com",
       "authType": "oauth",
+      "sourceType": "Exact (9Router)",
       "active": true,
       "status": "active",
       "requests": 15,
@@ -44,6 +46,7 @@
       "provider": "antigravity",
       "account": "ojanbebek1@gmail.com",
       "authType": "oauth",
+      "sourceType": "Exact (9Router)",
       "active": true,
       "status": "active",
       "requests": 0,
@@ -59,6 +62,7 @@
       "provider": "antigravity",
       "account": "yulipura7@gmail.com",
       "authType": "oauth",
+      "sourceType": "Exact (9Router)",
       "active": true,
       "status": "active",
       "requests": 0,
@@ -74,6 +78,7 @@
       "provider": "antigravity",
       "account": "hanifaja036@gmail.com",
       "authType": "oauth",
+      "sourceType": "Exact (9Router)",
       "active": true,
       "status": "active",
       "requests": 0,
@@ -89,6 +94,7 @@
       "provider": "mmf",
       "account": "mmf (shared/free)",
       "authType": "provider",
+      "sourceType": "Exact (9Router)",
       "active": true,
       "status": "active",
       "requests": 4,
@@ -104,6 +110,7 @@
       "provider": "opencode",
       "account": "opencode (shared/free)",
       "authType": "provider",
+      "sourceType": "Exact (9Router)",
       "active": true,
       "status": "active",
       "requests": 603,
@@ -119,6 +126,7 @@
       "provider": "trae",
       "account": "Trae (Free)",
       "authType": "ide",
+      "sourceType": "IDE Status",
       "active": true,
       "status": "active",
       "requests": 0,
@@ -126,7 +134,7 @@
       "completionTokens": 0,
       "totalTokens": 0,
       "cost": 0.0,
-      "lastUsed": "2026-12-18T20:49:15.097891+00:00"
+      "lastUsed": "2026-12-18T20:56:48.453128+00:00"
     }
   ],
   "models": [
@@ -255,71 +263,95 @@
   ],
   "antigravity": {
     "available": true,
+    "path": "C:\\Users\\asset\\.gemini\\antigravity\\conversation_summaries.db",
     "conversations": 466,
-    "steps": 119733,
-    "lastActivity": "2026-12-18 20:49:12.3443726+00:00",
-    "recentConversations": [
-      {
-        "id": "db355a8d",
-        "title": "ePlus AI Toolkit Update for Mumu Player",
-        "steps": 613,
-        "lastModified": "2026-12-18 20:49:12.3443726+00:00"
-      },
-      {
-        "id": "5ec6259f",
-        "title": "Google One ADB Automation Script",
-        "steps": 565,
-        "lastModified": "2026-12-18 19:26:25.5251557+00:00"
-      },
-      {
-        "id": "de13b913",
-        "title": "GitLab CRMBE Service CI/CD Migration",
-        "steps": 50,
-        "lastModified": "2026-12-18 10:49:58.5548983+00:00"
-      },
-      {
-        "id": "818f9fc3",
-        "title": "Checking Pending CRQ Status",
-        "steps": 340,
-        "lastModified": "2026-12-18 05:59:53.9383823+00:00"
-      },
-      {
-        "id": "f097b30e",
-        "title": "Create RMS Automation Gitlab Repo",
-        "steps": 2992,
-        "lastModified": "2026-12-18 05:33:37.5516951+00:00"
-      },
-      {
-        "id": "03f2cec9",
-        "title": "(untitled)",
-        "steps": 8,
-        "lastModified": "2026-12-17 19:00:06.7234008+00:00"
-      },
-      {
-        "id": "6c64249b",
-        "title": "Troubleshooting Api 401 Error",
-        "steps": 3086,
-        "lastModified": "2026-12-17 16:49:10.5511634+00:00"
-      },
-      {
-        "id": "8e01ab5b",
-        "title": "(untitled)",
-        "steps": 46,
-        "lastModified": "2026-12-17 16:13:33.2765469+00:00"
-      }
-    ]
+    "steps": 119782,
+    "lastActivity": "2026-12-18 20:56:45.0666974+00:00",
+    "transcriptCount": 138,
+    "transcriptMB": 66.73,
+    "estimatedTokens": 17491804
   },
   "trae": {
     "available": true,
+    "path": "C:\\Users\\asset\\AppData\\Roaming\\Trae\\User\\globalStorage\\storage.json",
     "version": "2.3.68993",
     "region": "cn",
     "plan": "Free",
     "dollarUsageBilling": true,
-    "skillsCount": 13,
+    "skillsCount": 15,
     "mcpConfigured": true
   },
   "mcpGate": {
     "available": false,
+    "path": "C:\\Users\\asset\\.mcp-gate\\mcp_gate.db",
     "clients": []
+  },
+  "analytics": {
+    "promptRatio": 198.3,
+    "avgTokensPerRequest": 37550,
+    "grade": "D",
+    "verdict": "Sangat Boros (Input/Context Bloat)",
+    "detail": "Rasio Prompt:Output = 198.3:1 (target sehat ~15:1) dan rata-rata 37,550 token/request. 99.5% token habis di input ulang (system prompt panjang, puluhan skills, dan pembacaan file penuh).",
+    "beforeAfter": {
+      "cutoff": "2026-12-19T03:40:00",
+      "before": {
+        "requests": 628,
+        "promptTokens": 23463128,
+        "completionTokens": 118311,
+        "totalTokens": 23581439,
+        "cost": 1.407321
+      },
+      "after": {
+        "requests": 0,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "totalTokens": 0,
+        "cost": 0.0
+      }
+    },
+    "optimizerConfig": {
+      "skillsBefore": 88,
+      "skillsAfterAgy": 17,
+      "skillsAfterTrae": 15,
+      "mcpCapBefore": 2500,
+      "mcpCapAfter": 1800,
+      "tools": [
+        "Caveman (Output -65%)",
+        "RTK (CLI -70%)",
+        "jcodemunch-mcp (AST)",
+        "agy-fast (Batch)",
+        "mcp-gate (Lazy 1800 tok)"
+      ]
+    },
+    "sources": [
+      {
+        "name": "9Router SQLite",
+        "status": "LIVE",
+        "type": "Exact API Tokens",
+        "path": "C:\\Users\\asset\\AppData\\Roaming\\9router\\db\\data.sqlite",
+        "note": "Mencatat token presisi untuk request yang lewat proxy 9Router."
+      },
+      {
+        "name": "Antigravity Local DB & Logs",
+        "status": "LIVE",
+        "type": "Estimated (~bytes/4)",
+        "path": "C:\\Users\\asset\\.gemini\\antigravity\\conversation_summaries.db",
+        "note": "466 sesi, 119,782 steps, 66.73 MB transcript lokal (~17,491,804 est. token)."
+      },
+      {
+        "name": "Trae AI Storage",
+        "status": "LIVE",
+        "type": "Plan & Config",
+        "path": "C:\\Users\\asset\\AppData\\Roaming\\Trae\\User\\globalStorage\\storage.json",
+        "note": "Trae tidak menyimpan log token LLM lokal; angka token Trae akan terisi otomatis lewat mcp-gate / 9Router setelah restart Trae."
+      },
+      {
+        "name": "mcp-gate Telemetry DB",
+        "status": "PENDING RESTART",
+        "type": "Exact Tool Tokens (agy vs trae)",
+        "path": "C:\\Users\\asset\\.mcp-gate\\mcp_gate.db",
+        "note": "Terbuat otomatis saat Antigravity atau Trae memanggil MCP lewat mcp-gate."
+      }
+    ]
   }
 }
